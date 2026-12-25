@@ -6,7 +6,6 @@ const Footer = ({ onOpenPalette }) => (
         <p className="max-w-xl text-sm text-zinc-400">Frontend developer based in Phnom Penh, building clean and responsive web interfaces.</p>
         <div className="flex flex-wrap items-center justify-center gap-5 pt-1">
           <a href="#work" className="text-sm text-cyan-200 transition duration-300 hover:-translate-y-0.5 hover:text-cyan-400">Projects</a>
-          <a href="#pac-demo" className="text-sm text-cyan-200 transition duration-300 hover:-translate-y-0.5 hover:text-cyan-400">PAC Demo</a>
           <a href="#contact" className="text-sm text-cyan-200 transition duration-300 hover:-translate-y-0.5 hover:text-cyan-400">Contact</a>
           <a href="https://github.com/Kheangladet" target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-200 transition duration-300 hover:-translate-y-0.5 hover:text-cyan-400">GitHub</a>
           <a href="https://www.facebook.com/soladet.kheang/" target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-200 transition duration-300 hover:-translate-y-0.5 hover:text-cyan-400">Facebook</a>

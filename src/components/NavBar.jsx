@@ -15,7 +15,7 @@ const NavBar = ({ onOpenPalette, accent, onChangeAccent }) => {
       (entries) => entries.forEach((entry) => entry.isIntersecting && setActiveSection(entry.target.id)),
       { rootMargin: "-35% 0px -55% 0px" },
     );
-    ["home", "work", "pac-demo", "about", "contact"].forEach((id) => {
+    ["home", "work", "about", "contact"].forEach((id) => {
       const section = document.getElementById(id);
       if (section) observer.observe(section);
     });
@@ -47,7 +47,6 @@ const NavBar = ({ onOpenPalette, accent, onChangeAccent }) => {
   const navLinks = [
     { label: "Home", id: "home" },
     { label: "Projects", id: "work" },
-    { label: "PAC Demo", id: "pac-demo" },
     { label: "About", id: "about" },
     { label: "Contact", id: "contact" },
   ];

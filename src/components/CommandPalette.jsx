@@ -119,13 +119,6 @@ const CommandPalette = ({
       action: () => scrollTo("work"),
     },
     {
-      id: "nav-pac-demo",
-      group: "Navigation",
-      label: "Go to PAC Photo Finder Demo",
-      hint: "#pac-demo",
-      action: () => scrollTo("pac-demo"),
-    },
-    {
       id: "nav-contact",
       group: "Navigation",
       label: "Go to Contact",

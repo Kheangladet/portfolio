@@ -1,7 +1,7 @@
 # Kheang Ladet — Portfolio
 
-React portfolio with a Vercel serverless contact API, a fake-data PAC Photo
-Finder demo, and a Gmail-compatible SMTP mailer.
+React portfolio with a Vercel serverless contact API and a Gmail-compatible
+SMTP mailer.
 
 ## Stack
 
@@ -94,12 +94,6 @@ Configure `FRONTEND_ORIGINS` as a comma-separated list of exact origins. Local
 development defaults to `http://localhost:5173`; production deployments should
 set the production domain (and any allowed preview domains) in Vercel project
 environment variables.
-
-## PAC Photo Finder demo
-
-The demo is entirely local and uses only fictional names, `DEMO-*` IDs, and a
-generic SVG placeholder illustration. It has no connection to real records or
-photos.
 
 ## Checks and production build
 

@@ -3,7 +3,6 @@ import Hero from "./pages/Hero";
 import Work from "./pages/Work";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import PacPhotoFinder from "./pages/PacPhotoFinder";
 import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 import CommandPalette from "./components/CommandPalette";
@@ -97,7 +96,6 @@ function App() {
           emailCopied={emailCopied}
         />
         <Work onStartInquiry={handleStartInquiry} />
-        <PacPhotoFinder />
         <About
           onOpenCv={() => setIsCvOpen(true)}
           onCopyEmail={handleCopyEmail}

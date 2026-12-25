@@ -164,16 +164,6 @@ const Work = ({ onStartInquiry }) => {
           <p className={`mx-auto text-base sm:text-lg text-cyan-200/90 max-w-2xl leading-8 ${isVisible ? "animate-slide-in-right" : ""}`}>A collection of modern frontend projects focused on responsive design, clean user experiences, and interactive web interfaces.</p>
         </div>
 
-        <div className="mb-8 text-center">
-          <a
-            href="#pac-demo"
-            className="inline-flex rounded-xl border border-cyan-400/35 px-5 py-3 text-sm font-semibold text-cyan-200 transition hover:border-cyan-300 hover:bg-cyan-400/10"
-          >
-            Try the PAC Photo Finder demo →
-          </a>
-          <p className="mt-2 text-xs text-zinc-500">Fictional sample records and placeholder images only</p>
-        </div>
-
         <div className={`mb-8 flex flex-wrap justify-center gap-2 ${isVisible ? "animate-slide-in-up" : "reveal-pending"}`} role="tablist" aria-label="Filter projects">
           {["All", "Live", "Concept"].map((option) => (
             <button
