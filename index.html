@@ -1,94 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kheang Ladet - Web Developer Portfolio showcasing skills, projects, and contact information.">
-  <title>Portfolio - Kheang Ladet</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-  <!-- Navigation -->
-  <nav class="navbar">
-    <a href="#home">Home</a>
-    <a href="#about">About Me</a>
-    <a href="#skills">My Skills</a>
-    <a href="#contact">Contact</a>
-    <button id="themeToggle">🌙</button>
-  </nav>
-
-  <!-- Header -->
-  <header id="home" class="header fade-in">
-    <img src="photo_2025-09-23_13-44-25.jpg" alt="My Photo">
-    <div class="intro">
-      <p class="start">Hello,</p>
-      <h1>I’m Kheang Ladet</h1>
-      <h2 id="role"></h2>
-      <button>Hire Me</button>
-    </div>
-  </header>
-
-  <!-- About Section -->
-  <section id="about" class="about-me fade-in">
-    <h2 class="text-3">About Me</h2>
-    <p class="text-4">Passionate Web Developer</p>
-    <p>
-      I’m a web developer who loves creating clean, modern, and responsive websites. 
-      I have strong skills in frontend development and am constantly learning new technologies 
-      to become a future software engineer.
-    </p>
-    <button>Download CV</button>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="my-skills fade-in">
-    <h2 class="text-3">My Skills</h2>
-    <p class="text-4">Technical Level</p>
-    <div class="skills-container">
-      <div class="skill">
-        <h3>HTML</h3>
-        <div class="progress-bar">
-          <div class="progress" data-width="90%"></div>
-        </div>
-      </div>
-      <div class="skill">
-        <h3>CSS</h3>
-        <div class="progress-bar">
-          <div class="progress" data-width="85%"></div>
-        </div>
-      </div>
-      <div class="skill">
-        <h3>JavaScript</h3>
-        <div class="progress-bar">
-          <div class="progress" data-width="75%"></div>
-        </div>
-      </div>
-      <div class="skill">
-        <h3>Python</h3>
-        <div class="progress-bar">
-          <div class="progress" data-width="70%"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="contact fade-in">
-    <h2 class="text-3">Contact Me</h2>
-    <p>Email: <a href="mailto:kheangladet702@gmail.com">kheangladet702@gmail.com</a></p>
-    <p>LinkedIn: <a href="http://linkedin.com/in/kheang-ladet" target="_blank">linkedin.com/in/kheang-ladet</a></p>
-    <p>GitHub: <a href="https://github.com/Kheangladet" target="_blank">github.com/Kheangladet</a></p>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 KHEANG LADET | All Rights Reserved</p>
-  </footer>
-
-  <!-- Back to Top -->
-  <button id="backToTop">↑</button>
-
-  <!-- Script -->
-  <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020617" />
+    <meta
+      name="description"
+      content="Portfolio of Kheang Ladet, a frontend web developer building responsive, accessible interfaces with React and Tailwind CSS."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kheang Ladet | Web Developer" />
+    <meta
+      property="og:description"
+      content="Frontend developer building clean, responsive React & Tailwind CSS interfaces. View projects, GitHub activity, and HR snapshot."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Kheang Ladet | Web Developer" />
+    <meta
+      name="twitter:description"
+      content="Frontend developer building clean, responsive React & Tailwind CSS interfaces."
+    />
+    <title>Kheang Ladet | Web Developer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
